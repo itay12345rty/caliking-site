@@ -1,0 +1,11 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #fff; color: #161616; font: 17px/1.55 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 22px 64px; }
+h1 { font-size: 32px; line-height: 1.15; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 32px 0 6px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 22px; }
+a { color: inherit; }
+.small { color: #595959; font-size: 15px; }
+nav { margin-bottom: 32px; }
+nav a { margin-right: 16px; }
